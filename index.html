@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIGHTY-UP Privacy Policy</title>
+<style>
+:root { color-scheme: light dark; --ink: #1c1b19; --soft: #5d5a55; --line: #e2dfd9; --paper: #fbfaf8; --link: #1a5fb4; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ecebe8; --soft: #a6a39d; --line: #34322f; --paper: #161514; --link: #8ab4f8; } }
+* { box-sizing: border-box; }
+body { margin: 0; word-break: keep-all; overflow-wrap: break-word; background: var(--paper); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 40px 20px 72px; }
+nav { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--soft); margin-bottom: 28px; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; text-wrap: balance; }
+h2 { font-size: 19px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 22px 0 4px; }
+p { margin: 6px 0; }
+h1 + p, h1 + p + p { color: var(--soft); font-size: 14px; }
+ul { margin: 6px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+a { color: var(--link); }
+code { font: inherit; }
+.scroll { overflow-x: auto; margin: 10px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+<nav><span>LIGHTY-UP</span><a href="ko.html" lang="ko">한국어</a></nav>
+<h1>LIGHTY-UP Privacy Policy</h1>
+<p>Effective date: December 6, 2026</p>
+<p>Contact: <a href="mailto:sys25692@gmail.com">sys25692@gmail.com</a></p>
+<h2>In one line</h2>
+<p>LIGHTY-UP sends nothing to its maker. There is no account, no advertising, and no analytics or tracking.</p>
+<h2>What the app handles</h2>
+<h3>Photos and videos</h3>
+<ul>
+<li><strong>Viewing from a memory card or folder</strong>: the app reads the photos in the folder you choose and shows them. It only reads; it never deletes or changes files on the card.</li>
+<li><strong>Saving</strong>: the photos you pick are copied to the place you choose (your phone's photo library, a folder, or another app through the share sheet).</li>
+<li><strong>When connected to an Immich server</strong>: the app talks only to the server whose address you entered. Viewing, search, albums, favorites, trash and upload all happen on that server. Photos you send to Trash go to the server's trash; the app never deletes permanently.</li>
+<li>Small pictures are kept on the device for a while so screens load quickly. They are removed when you delete the app.</li>
+</ul>
+<h3>Server address, API key and sign-in</h3>
+<ul>
+<li>The server address and API key you enter for Immich are stored <strong>only on your device</strong> (Keychain on iPhone, encrypted storage on Android).</li>
+<li>If you connect with "Sign in to Immich", the email and password you enter are used <strong>once, to sign in to your own server</strong>. The app uses that sign-in to create one API key for itself and signs out immediately. The password is not stored.</li>
+<li>If the server address starts with <code>http://</code>, the password travels to the server unencrypted. The app tells you when that is the case.</li>
+<li>None of this is sent anywhere except your own server.</li>
+</ul>
+<h3>Marks kept on the device</h3>
+<ul>
+<li>Favorite, trash and "saved" marks, view settings and the last folder you opened are stored only on your device.</li>
+</ul>
+<h2>Permissions the app uses</h2>
+<div class="scroll"><table><thead><tr><th>Permission</th><th>When</th><th>Why</th></tr></thead><tbody>
+<tr><td>Add to Photos (iPhone)</td><td>When you tap "Save to Photos app"</td><td>To put the photos you picked into your library. Existing photos are never read.</td></tr>
+<tr><td>Local Network (iPhone)</td><td>When connecting to a server at home</td><td>To reach an Immich server on the same Wi-Fi.</td></tr>
+<tr><td>Folder access</td><td>When you open a card or folder</td><td>Only the folder you choose is read.</td></tr>
+<tr><td>Vibration</td><td>When you move between or mark photos</td><td>Haptic feedback.</td></tr>
+<tr><td>Storage (Android 9 and older)</td><td>When you tap "Save to Photos app"</td><td>To put the photos you picked into the pictures folder on older Android versions. Newer versions do not use this permission.</td></tr>
+</tbody></table></div>
+<h2>What goes elsewhere</h2>
+<ul>
+<li><strong>Map</strong>: when you open the map while connected to an Immich server, map tiles are fetched from the map provider configured on that server. That provider can see your device's IP address.</li>
+<li><strong>Sharing</strong>: when you tap "Share", the photos you picked are handed to the app you choose. From there that app's policy applies.</li>
+<li>Nothing else is sent to the maker or to any third party.</li>
+</ul>
+<h2>Children</h2>
+<p>The app is not directed at children and collects no personal information from anyone.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the effective date above is updated and the change is noted in the app's update notes.</p>
+</main>
+</body>
+</html>

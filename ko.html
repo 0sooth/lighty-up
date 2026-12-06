@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIGHTY-UP 개인정보 안내</title>
+<style>
+:root { color-scheme: light dark; --ink: #1c1b19; --soft: #5d5a55; --line: #e2dfd9; --paper: #fbfaf8; --link: #1a5fb4; }
+@media (prefers-color-scheme: dark) { :root { --ink: #ecebe8; --soft: #a6a39d; --line: #34322f; --paper: #161514; --link: #8ab4f8; } }
+* { box-sizing: border-box; }
+body { margin: 0; word-break: keep-all; overflow-wrap: break-word; background: var(--paper); color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 40px 20px 72px; }
+nav { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--soft); margin-bottom: 28px; }
+h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; text-wrap: balance; }
+h2 { font-size: 19px; margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+h3 { font-size: 16px; margin: 22px 0 4px; }
+p { margin: 6px 0; }
+h1 + p, h1 + p + p { color: var(--soft); font-size: 14px; }
+ul { margin: 6px 0; padding-left: 20px; }
+li { margin: 4px 0; }
+a { color: var(--link); }
+code { font: inherit; }
+.scroll { overflow-x: auto; margin: 10px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--line); }
+th { color: var(--soft); font-weight: 600; white-space: nowrap; }
+</style>
+</head>
+<body>
+<main>
+<nav><span>LIGHTY-UP</span><a href="./" lang="en">English</a></nav>
+<h1>LIGHTY-UP 개인정보 안내</h1>
+<p>시행일: 2026년 12월 6일</p>
+<p>문의: <a href="mailto:sys25692@gmail.com">sys25692@gmail.com</a></p>
+<h2>한 줄로</h2>
+<p>LIGHTY-UP은 만든 사람에게 아무것도 보내지 않습니다. 계정이 없고, 광고가 없고, 쓰는 모습을 재는 도구(분석 · 추적)가 없습니다.</p>
+<h2>앱이 다루는 것</h2>
+<h3>사진과 동영상</h3>
+<ul>
+<li><strong>메모리 카드 · 폴더에서 보기</strong>: 고른 폴더의 사진을 읽어 화면에 보여 줍니다. 읽기만 하고, 카드의 파일을 지우거나 바꾸지 않습니다.</li>
+<li><strong>담기</strong>: 고른 사진을 내가 정한 곳(폰의 사진 앱, 폴더, 다른 앱으로 공유)에 사본으로 담습니다.</li>
+<li><strong>Immich 서버에 연결했을 때</strong>: 내가 넣은 주소의 서버와만 주고받습니다. 사진 보기 · 찾기 · 앨범 · 하트 · 휴지통 · 올리기가 그 서버에서 이루어집니다. 휴지통으로 보낸 사진은 서버의 휴지통에 들어가며, 앱이 영구 삭제를 하지는 않습니다.</li>
+<li>빠르게 보이도록 작은 그림을 이 기기에 잠시 보관합니다. 앱을 지우면 함께 지워집니다.</li>
+</ul>
+<h3>서버 주소, API 키, 로그인</h3>
+<ul>
+<li>Immich에 연결할 때 넣는 서버 주소와 API 키는 <strong>이 기기에만</strong> 보관합니다(아이폰은 키체인, 안드로이드는 암호화된 저장소).</li>
+<li>"Immich 로그인으로" 연결하면, 넣은 이메일과 비밀번호는 <strong>내 서버에 로그인하는 데 한 번만</strong> 쓰입니다. 앱은 그 로그인으로 API 키를 하나 만들어 받고 바로 로그아웃합니다. 비밀번호는 저장하지 않습니다.</li>
+<li>서버 주소가 <code>http://</code>로 시작하면 비밀번호가 암호화되지 않은 채 서버로 갑니다. 앱이 그때 알려 줍니다.</li>
+<li>내 서버 말고는 어디에도 보내지 않습니다.</li>
+</ul>
+<h3>이 기기에 남는 표시</h3>
+<ul>
+<li>하트 · 휴지통 · "담음" 표시, 보기 설정, 마지막으로 연 폴더의 기억은 이 기기에만 저장합니다.</li>
+</ul>
+<h2>앱이 쓰는 권한</h2>
+<div class="scroll"><table><thead><tr><th>권한</th><th>언제</th><th>무엇을 위해</th></tr></thead><tbody>
+<tr><td>사진 추가(아이폰)</td><td>"사진 앱에 담기"를 누를 때</td><td>고른 사진을 사진 앱에 넣습니다. 이미 있는 사진은 읽지 않습니다.</td></tr>
+<tr><td>로컬 네트워크(아이폰)</td><td>집 안의 서버에 연결할 때</td><td>같은 Wi-Fi에 있는 Immich 서버에 닿기 위해서입니다.</td></tr>
+<tr><td>폴더 고르기</td><td>카드 · 폴더를 열 때</td><td>고른 폴더만 읽습니다.</td></tr>
+<tr><td>진동</td><td>사진을 넘기거나 표시할 때</td><td>손끝 반응(햅틱)을 줍니다.</td></tr>
+<tr><td>저장(안드로이드 9 이하)</td><td>"사진 앱에 담기"를 누를 때</td><td>오래된 안드로이드에서 고른 사진을 사진 폴더에 넣습니다. 새 안드로이드에서는 이 권한을 쓰지 않습니다.</td></tr>
+</tbody></table></div>
+<h2>다른 곳으로 가는 것</h2>
+<ul>
+<li><strong>지도</strong>: Immich 서버에 연결해 지도를 열면, 그 서버에 설정된 지도 제공처에서 지도 그림을 받습니다. 이때 그 제공처가 이 기기의 인터넷 주소(IP)를 알 수 있습니다.</li>
+<li><strong>공유</strong>: "공유"를 누르면 고른 사진이 내가 고른 앱으로 넘어갑니다. 그 뒤는 그 앱의 방침을 따릅니다.</li>
+<li>그 밖에 만든 사람이나 제3자에게 보내는 것은 없습니다.</li>
+</ul>
+<h2>어린이</h2>
+<p>어린이를 대상으로 만든 앱이 아니며, 누구의 개인정보도 모으지 않습니다.</p>
+<h2>바뀔 때</h2>
+<p>이 안내가 바뀌면 이 문서의 시행일을 고치고, 앱 업데이트 안내에 적습니다.</p>
+</main>
+</body>
+</html>
